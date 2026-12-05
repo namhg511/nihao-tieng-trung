@@ -1,18 +1,17 @@
 {
   "name": "nihao-tieng-trung",
-  "version": "1.0.0",
-  "description": "",
-  "main": "main.js",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Từ điển Trung–Việt có Hán Việt, mở ngay trên mọi thiết bị",
+  "type": "commonjs",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "electron .",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
     "build-db": "node build-db.js"
   },
-  "keywords": [],
-  "author": "",
   "license": "ISC",
-  "type": "commonjs",
   "devDependencies": {
-    "electron": "^44.4.5"
+    "vite": "^8.4.1"
   }
 }
